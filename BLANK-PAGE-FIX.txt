@@ -1,0 +1,16 @@
+Blank page fix applied:
+
+1. vite.config.js now uses:
+   base: './'
+
+   This makes generated JS/CSS asset paths relative instead of hard-coded to
+   /erasmus-portfolio/. It avoids blank pages when the GitHub repository name
+   or GitHub Pages URL path is different.
+
+2. Keep Pages deployment source as GitHub Actions.
+
+3. After uploading this version to GitHub:
+   - Go to Actions
+   - Open Deploy to GitHub Pages
+   - Confirm the run is green/successful
+   - Then open Settings > Pages and use the Pages URL shown there.
